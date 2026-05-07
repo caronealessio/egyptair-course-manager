@@ -1,0 +1,135 @@
+<core:FragmentDefinition xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    xmlns:l="sap.ui.layout"
+    xmlns:f="sap.ui.layout.form">
+
+    <Dialog id="dlgRegistration"
+        class="dlgRegistration"
+        contentWidth="560px"
+        resizable="true"
+        showHeader="false">
+
+        <content>
+            <VBox id="pnlDlgContent"
+                width="100%">
+
+                <!-- Testata navy con titolo dialog + dati corso -->
+                <VBox id="pnlDlgCourseInfoBox"
+                    class="dlgCourseInfoBox"
+                    width="100%">
+                    <Text id="txtDlgTitle"
+                        text="{i18n>dlg_registrationTitle}"
+                        class="dlgDialogLabel" />
+                    <Title id="txtDlgCourseTitle"
+                        text="{selectedCourse>/title}"
+                        level="H3"
+                        class="dlgCourseTitle" />
+                    <HBox id="pnlDlgCourseMeta"
+                        alignItems="Center">
+                        <core:Icon id="icnDlgDuration"
+                            src="sap-icon://time-entry-request" />
+                        <Text id="txtDlgDuration"
+                            text="{selectedCourse>/duration}"
+                            class="dlgCourseInfoText" />
+                        <core:Icon id="icnDlgLevel"
+                            src="sap-icon://course-book" />
+                        <Text id="txtDlgLevel"
+                            text="{selectedCourse>/level}"
+                            class="dlgCourseInfoText" />
+                        <Text id="txtDlgCategory"
+                            text="{selectedCourse>/category}"
+                            class="badge" />
+                    </HBox>
+                </VBox>
+
+                <!-- Form di registrazione -->
+                <f:SimpleForm id="frmRegistration"
+                    editable="true"
+                    layout="ResponsiveGridLayout"
+                    labelSpanXL="4"
+                    labelSpanL="4"
+                    labelSpanM="4"
+                    labelSpanS="12"
+                    emptySpanXL="0"
+                    emptySpanL="0"
+                    emptySpanM="0"
+                    emptySpanS="0"
+                    columnsXL="2"
+                    columnsL="2"
+                    columnsM="1">
+
+                    <f:content>
+
+                        <!-- Nome -->
+                        <Label id="lblFirstName"
+                            text="{i18n>lbl_firstName}"
+                            required="true"
+                            labelFor="inpFirstName" />
+                        <Input id="inpFirstName"
+                            placeholder="{i18n>plh_firstName}"
+                            maxLength="50" />
+
+                        <!-- Cognome -->
+                        <Label id="lblLastName"
+                            text="{i18n>lbl_lastName}"
+                            required="true"
+                            labelFor="inpLastName" />
+                        <Input id="inpLastName"
+                            placeholder="{i18n>plh_lastName}"
+                            maxLength="50" />
+
+                        <!-- Telefono -->
+                        <Label id="lblPhone"
+                            text="{i18n>lbl_phone}"
+                            required="true"
+                            labelFor="inpPhone" />
+                        <Input id="inpPhone"
+                            placeholder="{i18n>plh_phone}"
+                            maxLength="20" />
+
+                        <!-- Email -->
+                        <Label id="lblEmail"
+                            text="{i18n>lbl_email}"
+                            required="true"
+                            labelFor="inpEmail" />
+                        <Input id="inpEmail"
+                            placeholder="{i18n>plh_email}"
+                            maxLength="100" />
+
+                        <!-- Codice Fiscale -->
+                        <Label id="lblFiscalCode"
+                            text="{i18n>lbl_fiscalCode}"
+                            required="true"
+                            labelFor="inpFiscalCode" />
+                        <Input id="inpFiscalCode"
+                            placeholder="{i18n>plh_fiscalCode}"
+                            maxLength="16" />
+
+                        <!-- Indirizzo -->
+                        <Label id="lblAddress"
+                            text="{i18n>lbl_address}"
+                            required="true"
+                            labelFor="inpAddress" />
+                        <Input id="inpAddress"
+                            placeholder="{i18n>plh_address}"
+                            maxLength="200" />
+
+                    </f:content>
+                </f:SimpleForm>
+
+            </VBox>
+        </content>
+
+        <!-- Pulsanti footer -->
+        <buttons>
+            <Button id="btnCancel"
+                text="{i18n>btn_cancel}"
+                press=".onCancelPress" />
+            <Button id="btnConfirm"
+                text="{i18n>btn_confirm}"
+                press=".onConfirmPress"
+                type="Emphasized" />
+        </buttons>
+
+    </Dialog>
+</core:FragmentDefinition>

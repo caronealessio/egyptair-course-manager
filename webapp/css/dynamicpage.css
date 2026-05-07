@@ -1,0 +1,45 @@
+/* ═══════════════════════════════════════
+   DYNAMIC PAGE — stile banner EgyptAir
+═══════════════════════════════════════ */
+
+/* Barra titolo (sticky) */
+.sapFDynamicPageTitle {
+  background-color: var(--eg-dark) !important;
+  border-bottom: 3px solid var(--eg-gold) !important;
+}
+
+.sapFDynamicPageTitleMain {
+  padding: 0.6rem 0;
+}
+
+/* Logo nella barra del titolo */
+.hubLogo {
+  margin-right: 14px;
+  filter: brightness(0) invert(1); /* rende il logo bianco su sfondo navy */
+  flex-shrink: 0;
+}
+
+.hubLogoText {
+  color: var(--eg-white) !important;
+  font-size: 1.8rem !important;
+  font-weight: 800 !important;
+  letter-spacing: 4px !important;
+}
+
+.hubSubtitle {
+  color: rgba(255, 255, 255, 0.7) !important;
+  font-size: 0.92rem !important;
+  margin-top: 4px !important;
+}
+
+/* Sfondo area contenuto con gradiente EgyptAir + immagine aereo */
+.sapFDynamicPageContent {
+  background-color: #dce6f5 !important;
+  background-image:
+    url("../img/sfondo.png"),
+    linear-gradient(160deg, #c8d8f0 0%, #e8eef8 50%, #f0f4fb 100%) !important;
+  background-repeat: no-repeat !important;
+  background-position: right bottom, center center !important;
+  background-size: 480px auto, cover !important;
+  padding: 28px 20px !important;
+}

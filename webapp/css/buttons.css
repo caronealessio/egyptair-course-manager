@@ -1,0 +1,14 @@
+/* Sovrascrive le CSS variables SAP Horizon per i pulsanti Emphasized */
+:root {
+  --sapButton_Lite_TextColor: var(--eg-dark);
+  --sapButton_Emphasized_Background: var(--eg-dark);
+  --sapButton_Emphasized_BorderColor: var(--eg-dark);
+  --sapButton_Emphasized_TextColor: #ffffff;
+  --sapButton_Emphasized_Hover_Background: #1e3a6e;
+  --sapButton_Emphasized_Hover_BorderColor: #1e3a6e;
+  --sapButton_Emphasized_Active_Background: #1e3a6e;
+  --sapButton_Emphasized_Active_BorderColor: #1e3a6e;
+  --sapButton_Emphasized_TextShadow: none;
+  --sapPageHeader_Background: var(--eg-dark);
+  --sapPageHeader_TextColor: #ffffff;
+}

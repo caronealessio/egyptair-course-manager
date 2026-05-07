@@ -1,0 +1,162 @@
+<mvc:View controllerName="egyptaircoursemanager.controller.Home"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:f="sap.f"
+    xmlns:core="sap.ui.core"
+    displayBlock="true">
+
+    <f:DynamicPage id="dynPage"
+        class="hubPage"
+        headerExpanded="false"
+        toggleHeaderOnTitleClick="false">
+
+        <!-- Titolo principale dell'hub con logo EgyptAir, Training Hub e sottotitolo -->
+        <f:title>
+            <f:DynamicPageTitle>
+                <f:heading>
+                    <HBox alignItems="Center">
+                        <Image src="img/logo.png"
+                            height="56px"
+                            class="hubLogo" />
+                        <VBox>
+                            <Text text="TRAINING HUB"
+                                class="hubLogoText" />
+                            <Text text="{i18n>lbl_hubSubtitle}"
+                                class="hubSubtitle" />
+                        </VBox>
+                    </HBox>
+                </f:heading>
+            </f:DynamicPageTitle>
+        </f:title>
+
+        <!-- Contenuto principale: griglia di card-corso -->
+        <f:content>
+            <FlexBox wrap="Wrap"
+                justifyContent="SpaceAround"
+                alignItems="Stretch"
+                width="100%">
+
+                <!-- ── Card 1: Sicurezza a Bordo ── -->
+                <VBox class="courseCard">
+                    <VBox class="courseCardHeader">
+                        <core:Icon src="{courses>/items/0/icon}" />
+                        <Title text="{courses>/items/0/title}"
+                            level="H3" />
+                        <Text text="{courses>/items/0/category}"
+                            class="badge" />
+                    </VBox>
+                    <VBox class="courseCardBody">
+                        <Text text="{courses>/items/0/description}"
+                            wrapping="true" />
+                    </VBox>
+                    <VBox class="courseCardFooter">
+                        <HBox class="courseCardMeta"
+                            alignItems="Center">
+                            <core:Icon src="sap-icon://time-entry-request" />
+                            <Text text="{courses>/items/0/duration}" />
+                            <core:Icon src="sap-icon://course-book" />
+                            <Text text="{courses>/items/0/level}" />
+                        </HBox>
+                        <HBox justifyContent="End">
+                            <Link id="lnkRegister1"
+                                text="{i18n>btn_register}"
+                                press=".onRegisterPress"
+                                class="lnkRegister" />
+                        </HBox>
+                    </VBox>
+                </VBox>
+
+                <!-- ── Card 2: Gestione delle Emergenze ── -->
+                <VBox class="courseCard">
+                    <VBox class="courseCardHeader">
+                        <core:Icon src="{courses>/items/1/icon}" />
+                        <Title text="{courses>/items/1/title}"
+                            level="H3" />
+                        <Text text="{courses>/items/1/category}"
+                            class="badge" />
+                    </VBox>
+                    <VBox class="courseCardBody">
+                        <Text text="{courses>/items/1/description}"
+                            wrapping="true" />
+                    </VBox>
+                    <VBox class="courseCardFooter">
+                        <HBox class="courseCardMeta"
+                            alignItems="Center">
+                            <core:Icon src="sap-icon://time-entry-request" />
+                            <Text text="{courses>/items/1/duration}" />
+                            <core:Icon src="sap-icon://course-book" />
+                            <Text text="{courses>/items/1/level}" />
+                        </HBox>
+                        <HBox justifyContent="End">
+                            <Link id="lnkRegister2"
+                                text="{i18n>btn_register}"
+                                press=".onRegisterPress"
+                                class="lnkRegister" />
+                        </HBox>
+                    </VBox>
+                </VBox>
+
+                <!-- ── Card 3: Servizio Clienti Premium ── -->
+                <VBox class="courseCard">
+                    <VBox class="courseCardHeader">
+                        <core:Icon src="{courses>/items/2/icon}" />
+                        <Title text="{courses>/items/2/title}"
+                            level="H3" />
+                        <Text text="{courses>/items/2/category}"
+                            class="badge" />
+                    </VBox>
+                    <VBox class="courseCardBody">
+                        <Text text="{courses>/items/2/description}"
+                            wrapping="true" />
+                    </VBox>
+                    <VBox class="courseCardFooter">
+                        <HBox class="courseCardMeta"
+                            alignItems="Center">
+                            <core:Icon src="sap-icon://time-entry-request" />
+                            <Text text="{courses>/items/2/duration}" />
+                            <core:Icon src="sap-icon://course-book" />
+                            <Text text="{courses>/items/2/level}" />
+                        </HBox>
+                        <HBox justifyContent="End">
+                            <Link id="lnkRegister3"
+                                text="{i18n>btn_register}"
+                                press=".onRegisterPress"
+                                class="lnkRegister" />
+                        </HBox>
+                    </VBox>
+                </VBox>
+
+                <!-- ── Card 4: Procedure Operative Standard ── -->
+                <VBox class="courseCard">
+                    <VBox class="courseCardHeader">
+                        <core:Icon src="{courses>/items/3/icon}" />
+                        <Title text="{courses>/items/3/title}"
+                            level="H3" />
+                        <Text text="{courses>/items/3/category}"
+                            class="badge" />
+                    </VBox>
+                    <VBox class="courseCardBody">
+                        <Text text="{courses>/items/3/description}"
+                            wrapping="true" />
+                    </VBox>
+                    <VBox class="courseCardFooter">
+                        <HBox class="courseCardMeta"
+                            alignItems="Center">
+                            <core:Icon src="sap-icon://time-entry-request" />
+                            <Text text="{courses>/items/3/duration}" />
+                            <core:Icon src="sap-icon://course-book" />
+                            <Text text="{courses>/items/3/level}" />
+                        </HBox>
+                        <HBox justifyContent="End">
+                            <Link id="lnkRegister4"
+                                text="{i18n>btn_register}"
+                                press=".onRegisterPress"
+                                class="lnkRegister" />
+                        </HBox>
+                    </VBox>
+                </VBox>
+
+            </FlexBox>
+        </f:content>
+    </f:DynamicPage>
+</mvc:View>
